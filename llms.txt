@@ -1,0 +1,47 @@
+# InnoPlot Library
+
+> Books, whitepapers and toolkits by Koen Klokgieters, founder and CEO of InnoPlot (https://www.innoplot.com), on innovation management, innovation paradoxes, AI strategy and the development of innovation professionals.
+
+Koen Klokgieters has more than three decades of experience in strategy, innovation, technology and organisational transformation, including as Vice President at Capgemini Consulting and as a lecturer in business innovation and entrepreneurship. InnoPlot is an innovation expertise network offering consulting, interim management, coaching and the InnoPlot Academy. Contact: koen@innoplot.nl.
+
+## Books
+
+- [Innovatieparadoxen](https://www.innoplotlibrary.com/): Twelve innovation paradoxes and practice cases showing how companies resolved complex innovation challenges. Foreword by Prof. Dr. Ron Meyer. Price EUR 27.50.
+- [Leading Beyond the AI Paradox](https://www.innoplotlibrary.com/): How AI is reshaping competitive advantage, organisational capabilities, structures, decision-making and leadership, with frameworks, cases and questions for leaders. Price EUR 34.95.
+- [The Young Innovation Professional’s Field Guide](https://www.innoplotlibrary.com/): Recognisable professional challenges, practical responses and reflective questions across five innovation project phases, for students and young innovation professionals. Price EUR 23.95.
+
+## Toolkit
+
+- [Innovation Paradox Thinking Toolkit](https://www.innoplotlibrary.com/toolkit): seven A3 canvases (Analysis, Strategic Response, Integration, Contextual Differentiation, Dynamic Alternation, Explore a Synthesis, Strategic Learning Review) and a facilitator guide. Free with an account.
+
+## Whitepapers and articles (free download)
+
+- [Who Will Develop Your Next Generation of Professionals?](https://www.innoplotlibrary.com/resources): When AI takes over junior work, firms gain productivity but lose the experience that turns juniors into seniors. Four responses to that paradox.
+- [Beyond Traditional Apprenticeship: Reinventing Professional Development](https://www.innoplotlibrary.com/resources): Five building blocks for developing expertise when junior work no longer teaches it, from AI simulations to Professional Development Cells.
+- [Building the AI-Powered Professional Services Business Model](https://www.innoplotlibrary.com/resources): Efficiency, expertise or hybrid capability: three business model logics for the AI era, and how to run a portfolio of them without losing tomorrow's expertise.
+- [Client Intake & Proposal](https://www.innoplotlibrary.com/resources): Sixteen challenges you meet before a project even begins: how to question the briefing, run a professional client intake and write a proposal that earns trust.
+- [Analysis Phase](https://www.innoplotlibrary.com/resources): Fourteen challenges in making sense of a complex organisation, from jumping to solutions too quickly to knowing when your analysis is sufficient.
+- [Design Phase](https://www.innoplotlibrary.com/resources): Sixteen challenges in turning research into a solution: working with clear requirements, testing early and making design choices you can justify.
+- [Implementation Planning & Validation Phase](https://www.innoplotlibrary.com/resources): Fourteen challenges between a promising solution and organisational reality: ownership, resources, risks and a plan that can adapt.
+- [Client Pitch & Decision Phase](https://www.innoplotlibrary.com/resources): Fifteen challenges in pitching your recommendation, so that the client leaves ready to decide and knows exactly what to do next.
+- [Between Promise and Peril: A Moral Compass for the Age of AI](https://www.innoplotlibrary.com/resources): What earlier technological disruptions teach leaders about AI, and a five-dimension governance model for developing and deploying it responsibly.
+- [If the AI Bubble Bursts, Will You Win or Lose?](https://www.innoplotlibrary.com/resources): Why being right about a technology isn't the same as being right about the investment, and where value in the AI value chain is real versus priced on faith.
+- [The AI Resistance Pyramid](https://www.innoplotlibrary.com/resources): The five layers of resistance that block AI adoption, from knowledge to politics, and a Share, Learn, Play, Design process that turns resistance into ownership.
+- [The Real Impact of AI Is in Your Business Processes](https://www.innoplotlibrary.com/resources): How AI is shifting the seven core activities of every organisation from people to machines, including a one-page AI-readiness assessment.
+- [What Holds Society Together in the Age of AI?](https://www.innoplotlibrary.com/resources): What Zygmunt Bauman's “liquid modernity” teaches us about freedom, community and collective responsibility as intelligence becomes widely available.
+- [Understanding Innovation Paradoxes](https://www.innoplotlibrary.com/resources): Why competing convictions matter, and how the Innovation Paradox Analysis Canvas helps leadership teams make the tension between them visible.
+- [Responding to Innovation Paradoxes](https://www.innoplotlibrary.com/resources): Four ways to respond when two legitimate convictions both claim primacy: Integration, Contextual Differentiation, Dynamic Alternation and Synthesis.
+- [Choosing How to Respond to Innovation Paradoxes](https://www.innoplotlibrary.com/resources): From strategic choice to action: how to position, prioritise, design and learn from your responses to an innovation paradox.
+- [Managing Innovation as a Strategic Capability](https://www.innoplotlibrary.com/resources): Why competitive advantage depends on more than technology and new ideas, and which technological and commercial capabilities leaders must combine to create tomorrow's value.
+- [Leading Innovation in Complexity](https://www.innoplotlibrary.com/resources): Why strategy, structure and culture must evolve together, and how leaders can recognise complexity, reconcile different perspectives and navigate it without losing direction.
+- [Leading Through Innovation Paradoxes](https://www.innoplotlibrary.com/resources): Why the best strategic choices often lie beyond either-or thinking, and how the twelve innovation paradoxes help leaders turn competing perspectives into better decisions.
+- [Building the Capability for Innovation Synthesis](https://www.innoplotlibrary.com/resources): Why complex innovation requires more than analysis, control and consensus, introducing the Innovation Synthesis Maturity Model for developing that capability.
+- [Innovation Portfolio Management](https://www.innoplotlibrary.com/resources): Why choosing the right innovations is harder than managing the projects: how to design a balanced portfolio, use differentiated decision criteria and involve employees in the choices.
+- [Innovation Ecosystem Management](https://www.innoplotlibrary.com/resources): Why successful collaboration requires more than finding the right partners: aligning independent organisations through governance, mutual commitment and trust.
+- [Business Incubation and the Minimum Viable Business Concept](https://www.innoplotlibrary.com/resources): Why developing new business takes more than testing new ideas: the Lean New Business Canvas and the MVBC for deciding what to build, with whom and when.
+- [Hyperscale Platforms and the Power to Shape Markets](https://www.innoplotlibrary.com/resources): Why competitive advantage increasingly depends on who defines the rules of the game, and how to manage dependence on platforms or help create a new market context.
+
+## Optional
+
+- [InnoPlot](https://www.innoplot.com): the company behind the Library.
+- [Privacy policy](https://www.innoplotlibrary.com/privacy)

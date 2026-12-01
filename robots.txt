@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /crm
+Disallow: /account
+
+Sitemap: https://www.innoplotlibrary.com/sitemap.xml
